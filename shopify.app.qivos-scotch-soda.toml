@@ -46,3 +46,8 @@ redirect_urls = [ "https://scotch-soda-uae.vercel.app/api/auth" ]
 url = "https://scotch-soda-uae.vercel.app"
 subpath = "scotch-soda"
 prefix = "apps"
+
+# The app proxy is served from the store's own domain and its routes return API
+# responses only; no external resource is loaded from the online store.
+[network_access]
+allowed_sources = []
