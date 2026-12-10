@@ -139,7 +139,7 @@ import {
  * @typedef {import("libphonenumber-js").CountryCode} CountryCode
  */
 
-const APP_URL = "https://scotch-soda-uae.vercel.app";
+const APP_URL = "https://be-u-account-production.up.railway.app";
 const CUSTOMER_METAFIELDS_ENDPOINT = `${APP_URL}/customer-account/metafields`;
 const CUSTOMER_SEARCH_ENDPOINT = `${APP_URL}/api/proxy/persons/search`;
 const SEND_OTP_ENDPOINT = `${APP_URL}/api/proxy/sendOTP`;

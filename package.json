@@ -4,7 +4,7 @@
   "scripts": {
     "security:scan": "bash .githooks/pre-commit --ci",
     "build": "prisma generate && react-router build",
-    "dev": "cloudflared tunnel run shopify & shopify app dev --tunnel-url=https://scotch-soda-uae.vercel.app:3000",
+    "dev": "cloudflared tunnel run shopify & shopify app dev --tunnel-url=https://be-u-account-production.up.railway.app",
     "config:link": "shopify app config link",
     "generate": "shopify app generate",
     "deploy": "shopify app deploy",
